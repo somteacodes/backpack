@@ -1,0 +1,14 @@
+{
+  "colors": {
+    "primary": "#005B9C",
+    "secondary": "#00AFB9",
+    "tertiary": "#ADB6C4",
+    "success": "#6DC371",
+    "warning": "#F5A623"
+  },
+  "scheme": "content",
+  "contrast": 0,
+  "format": "hex",
+  "mode": "combined",
+  "output": "src/styles/m3-theme.css"
+}
