@@ -1,0 +1,99 @@
+:root {
+  --font-body: "Satoshi", sans-serif;
+}
+
+ 
+
+html {
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: var(--font-size);
+  line-height: var(--line-height);
+  letter-spacing: var(--letter-space);
+  color: var(--color-on-surface);
+}
+
+/* ─── Headings ──────────────────────────────────────────────────────────── */
+
+h1,
+.heading1 {
+  font-family: var(--font-display);
+  font-size: var(--font-size-6);
+  line-height: var(--line-height-6);
+  letter-spacing: var(--letter-space-6);
+  font-weight: 700;
+}
+
+h2,
+.heading2 {
+  font-family: var(--font-display);
+  font-size: var(--font-size-5);
+  line-height: var(--line-height-5);
+  letter-spacing: var(--letter-space-5);
+  font-weight: 700;
+}
+
+h3,
+.heading3 {
+  font-family: var(--font-display);
+  font-size: var(--font-size-4);
+  line-height: var(--line-height-4);
+  letter-spacing: var(--letter-space-4);
+  font-weight: 700;
+}
+
+h4,
+.heading4 {
+  font-family: var(--font-display);
+  font-size: var(--font-size-3);
+  line-height: var(--line-height-3);
+  letter-spacing: var(--letter-space-3);
+  font-weight: 700;
+}
+
+h5,
+.heading5 {
+  font-family: var(--font-display);
+  font-size: var(--font-size-2);
+  line-height: var(--line-height-2);
+  letter-spacing: var(--letter-space-2);
+  font-weight: 700;
+}
+
+h6,
+.heading6 {
+  font-family: var(--font-display);
+  font-size: var(--font-size-1);
+  line-height: var(--line-height-1);
+  letter-spacing: var(--letter-space-1);
+  font-weight: 700;
+}
+
+/* ─── Text Utilities ───────────────────────────────────────────────────── */
+
+.text-lg {
+  font-size: var(--font-size-1);
+  line-height: var(--line-height-1);
+  letter-spacing: var(--letter-space-1);
+}
+
+.text-base {
+  font-size: var(--font-size);
+  line-height: var(--line-height);
+  letter-spacing: var(--letter-space);
+}
+
+.text-sm {
+  font-size: var(--font-size-1b);
+  line-height: var(--line-height-1b);
+  letter-spacing: var(--letter-space-1b);
+}
+
+.text-xs {
+  font-size: var(--font-size-2b);
+  line-height: var(--line-height-2b);
+  letter-spacing: var(--letter-space-2b);
+}
